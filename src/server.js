@@ -13,6 +13,9 @@ const adminRoutes = require('./routes/admin');
 const app = express();
 const PORT = process.env.PORT || 3100;
 const JWT_SECRET = process.env.JWT_SECRET || 'change-me-in-production';
+app.get('/', (req, res) => {
+  res.send('API ONLINE 🚀');
+});
 
 app.use(cors());
 app.use(express.json({ limit: '50mb' }));
