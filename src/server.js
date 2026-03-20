@@ -49,3 +49,5 @@ app.get('/health', (req, res) => res.json({ status: 'ok', uptime: process.uptime
 app.listen(PORT, () => console.log(`WhatsApp API Gateway rodando na porta ${PORT}`));
 
 module.exports = { app, JWT_SECRET };
+
+res.send('FUNCIONOU AGORA 🔥🔥🔥');
