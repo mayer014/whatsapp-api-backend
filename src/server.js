@@ -38,6 +38,9 @@ app.use('/api/v1/messages', messageRoutes);
 app.use('/api/webhooks', webhookRoutes);
 app.use('/api/admin', adminRoutes);
 
+app.get('/', (req, res) => {
+  res.send('API ONLINE 🚀');
+});
 app.get('/health', (req, res) => res.json({ status: 'ok', uptime: process.uptime() }));
 
 app.listen(PORT, () => console.log(`WhatsApp API Gateway rodando na porta ${PORT}`));
